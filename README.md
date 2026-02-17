@@ -1,6 +1,5 @@
+
 Ambiente Virtual Local
-
-
 
 Descripción breve del proyecto.
 
@@ -70,4 +69,3 @@ deactivate
 **ModuleNotFoundError**
 - Verifica que el ambiente esté activo
 - Reinstala dependencias: `pip install -r requirements.txt`
-- 
